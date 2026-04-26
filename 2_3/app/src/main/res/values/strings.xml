@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Фотогалерея</string>
+    <string name="gallery_title">Фотогалерея</string>
+    <string name="gallery_empty">Фотографий пока нет.\nНажмите кнопку камеры.</string>
+    <string name="gallery_camera">Открыть камеру</string>
+    <string name="gallery_export">Экспорт в галерею</string>
+    <string name="gallery_export_success">Фото добавлено в галерею</string>
+    <string name="gallery_delete">Удалить фото</string>
+    <string name="photo_view_title">Фото</string>
+</resources>

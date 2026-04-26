@@ -1,0 +1,17 @@
+<resources>
+    <!-- Комфортная зелёно-бежевая палитра -->
+    <color name="primary">#FF5D8A6F</color>
+    <color name="primary_variant">#FF3D6B52</color>
+    <color name="secondary">#FFD4A574</color>
+    <color name="tertiary">#FF94B8B8</color>
+    <color name="background">#FFF5F5F0</color>
+    <color name="surface">#FFFAFAF8</color>
+    <color name="error">#FFBA4A4A</color>
+    <color name="black">#FF1A1A1A</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_secondary">#FF3D2817</color>
+    <color name="on_background">#FF1A1A1A</color>
+    <color name="on_surface">#FF2D2D2D</color>
+    <color name="on_error">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Список дел</string>
+    <string name="todo_title">Список дел</string>
+    <string name="todo_empty">Задач пока нет.\nНажмите + чтобы добавить.</string>
+    <string name="todo_new">Новая задача</string>
+    <string name="todo_edit">Редактировать задачу</string>
+    <string name="todo_hint_title">Название задачи</string>
+    <string name="todo_hint_desc">Описание (необязательно)</string>
+    <string name="todo_save">Сохранить</string>
+    <string name="todo_delete">Удалить</string>
+    <string name="todo_completed">Выполнено</string>
+    <string name="todo_color_switch">Цвет выполненных</string>
+</resources>

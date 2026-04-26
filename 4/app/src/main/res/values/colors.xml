@@ -1,0 +1,17 @@
+<resources>
+    <!-- Комфортная сине-голубая палитра -->
+    <color name="primary">#FF4A7C9B</color>
+    <color name="primary_variant">#FF2D5A77</color>
+    <color name="secondary">#FF6B9E8E</color>
+    <color name="tertiary">#FF9B8BC5</color>
+    <color name="background">#FFF5F7FA</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="error">#FFBA4A4A</color>
+    <color name="black">#FF1A1A1A</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+    <color name="on_background">#FF1A1A1A</color>
+    <color name="on_surface">#FF2D2D2D</color>
+    <color name="on_error">#FFFFFFFF</color>
+</resources>

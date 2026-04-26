@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Дневник</string>
+    <string name="diary_title">Дневник</string>
+    <string name="diary_empty">Записей пока нет.\nНажмите + чтобы создать первую.</string>
+    <string name="diary_new_entry">Новая запись</string>
+    <string name="diary_edit_entry">Редактировать запись</string>
+    <string name="diary_hint_title">Заголовок (необязательно)</string>
+    <string name="diary_hint_content">Текст записи…</string>
+    <string name="diary_save">Сохранить</string>
+    <string name="diary_delete">Удалить</string>
+    <string name="diary_new">Новая запись</string>
+</resources>
